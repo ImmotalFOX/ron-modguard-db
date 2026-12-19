@@ -1,0 +1,77 @@
+{
+  "format": "ron_modguard_mappings_v1",
+  "game_domain": "readyornot",
+  "description": "Community-verified filename/folder -> Nexus mod_id mappings for RoN-ModGuard. Submit PRs with verified mod_id only (no API keys or local paths).",
+  "mappings": [
+    {
+      "unit_key": "25_slots",
+      "mod_id": 9532,
+      "nexus_name": "More Equipment Slots (15-200) v1.6.1",
+      "summary": "Increases total loadout slots from 15 up to 200. Updated for RoN v1.6 \"The Fifth Gate\".",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9532"
+    },
+    {
+      "unit_key": "veteranai",
+      "mod_id": 5435,
+      "nexus_name": "Veteran AI",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435"
+    },
+    {
+      "unit_key": "tappy",
+      "mod_id": 2287,
+      "nexus_name": "Tappy",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/2287"
+    },
+    {
+      "unit_key": "playerlimiteditor",
+      "mod_id": 476,
+      "nexus_name": "Simple Mod Menu / Player Limit Editor",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/476"
+    },
+    {
+      "unit_key": "consoleunlocker",
+      "mod_id": 716,
+      "nexus_name": "Console Unlocker",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/716"
+    },
+    {
+      "unit_key": "lss",
+      "mod_id": 6420,
+      "nexus_name": "LSS",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/6420"
+    },
+    {
+      "unit_key": "bearing",
+      "mod_id": 9109,
+      "nexus_name": "Bearing",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9109"
+    },
+    {
+      "unit_key": "vant",
+      "mod_id": 5307,
+      "nexus_name": "Vant",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307"
+    },
+    {
+      "unit_key": "mechanix",
+      "mod_id": 3869,
+      "nexus_name": "Mechanix",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869"
+    },
+    {
+      "unit_key": "bender",
+      "mod_id": 5995,
+      "nexus_name": "Bender",
+      "summary": "",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5995"
+    }
+  ]
+}
