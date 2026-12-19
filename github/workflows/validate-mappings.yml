@@ -1,1 +1,58 @@
+name: Validate RoN-ModGuard Mappings
+
+on:
+  pull_request:
+    paths:
+      - 'ron_modguard_mappings_v1.json'
+  push:
+    branches: [main]
+    paths:
+      - 'ron_modguard_mappings_v1.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON schema and safety rules
+        run: |
+          python3 - <<'PY'
+          import json, re, sys
+
+          with open("ron_modguard_mappings_v1.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          errors = []
+          if data.get("format") != "ron_modguard_mappings_v1":
+              errors.append("format must be 'ron_modguard_mappings_v1'")
+          if data.get("game_domain") != "readyornot":
+              errors.append("game_domain must be 'readyornot'")
+          mappings = data.get("mappings")
+          if not isinstance(mappings, list):
+              errors.append("mappings must be a list")
+          else:
+              seen = set()
+              for idx, item in enumerate(mappings):
+                  uk = item.get("unit_key", "")
+                  mid = item.get("mod_id", 0)
+                  url = item.get("nexus_url", "")
+                  if not isinstance(uk, str) or not uk.strip():
+                      errors.append(f"[{idx}] invalid unit_key")
+                  if uk.lower() in seen:
+                      errors.append(f"[{idx}] duplicate unit_key: {uk}")
+                  seen.add(uk.lower())
+                  if not isinstance(mid, int) or mid <= 0:
+                      errors.append(f"[{idx}] mod_id must be positive int")
+                  if url and not re.match(r"^https://www\.nexusmods\.com/readyornot/mods/\d+", url):
+                      errors.append(f"[{idx}] unsafe nexus_url: {url}")
+                  raw_item = json.dumps(item)
+                  if re.search(r"[A-Za-z]:\\\\", raw_item) or "RMG_DPAPI" in raw_item or "apikey" in raw_item.lower():
+                      errors.append(f"[{idx}] forbidden local path or key detected")
+
+          if errors:
+              for e in errors:
+                  print("ERROR:", e)
+              sys.exit(1)
+          print(f"OK: {len(mappings)} verified mappings passed validation.")
+          PY
 
