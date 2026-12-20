@@ -1,4 +1,5 @@
 {
+  "description": "Community-verified filename/folder -> Nexus mod_id mappings for RoN-ModGuard. Submit PRs with verified mod_id only (no API keys or local paths).",
   "format": "ron_modguard_mappings_v1",
   "game_domain": "readyornot",
   "mappings": [
@@ -6,7 +7,6 @@
       "mod_id": 9532,
       "nexus_name": "More Equipment Slots (15-200) v1.6.1",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9532",
-      "picture_url": "",
       "summary": "Increases total loadout slots from 15 up to 200. Updated for RoN v1.6 \"The Fifth Gate\".",
       "unit_key": "25_slots"
     },
@@ -14,7 +14,6 @@
       "mod_id": 9109,
       "nexus_name": "Bearing",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9109",
-      "picture_url": "",
       "summary": "",
       "unit_key": "bearing"
     },
@@ -22,7 +21,6 @@
       "mod_id": 5995,
       "nexus_name": "Bender",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5995",
-      "picture_url": "",
       "summary": "",
       "unit_key": "bender"
     },
@@ -30,7 +28,6 @@
       "mod_id": 716,
       "nexus_name": "Console Unlocker",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/716",
-      "picture_url": "",
       "summary": "",
       "unit_key": "consoleunlocker"
     },
@@ -38,7 +35,6 @@
       "mod_id": 6420,
       "nexus_name": "LSS",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6420",
-      "picture_url": "",
       "summary": "",
       "unit_key": "lss"
     },
@@ -46,41 +42,16 @@
       "mod_id": 3869,
       "nexus_name": "Mechanix",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
-      "picture_url": "",
       "summary": "",
       "unit_key": "mechanix"
     },
     {
-      "mod_id": 476,
-      "nexus_name": "Simple Mod Menu / Player Limit Editor",
-      "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
-      "picture_url": "",
-      "summary": "",
-      "unit_key": "playerlimiteditor"
-    },
-    {
-      "mod_id": 2287,
-      "nexus_name": "Tappy",
-      "nexus_url": "https://www.nexusmods.com/readyornot/mods/2287",
-      "picture_url": "",
-      "summary": "",
-      "unit_key": "tappy"
-    },
-    {
-      "mod_id": 5307,
-      "nexus_name": "Vant",
-      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307",
-      "picture_url": "",
-      "summary": "",
-      "unit_key": "vant"
-    },
-    {
-      "mod_id": 5435,
-      "nexus_name": "Veteran AI",
-      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435",
-      "picture_url": "",
-      "summary": "",
-      "unit_key": "veteranai"
+      "mod_id": 9348,
+      "nexus_name": "AS VAL TACTICAL",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9348",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9348/9348-1795190084-1633084153.jpg",
+      "summary": "UPDATED TO \"THE FIFTH GATE\" This mod adds a new weapon, the AS VAL TACTICAL, featuring dynamic barrel heating, weapon inspection animation, actual SP-5/SP-6/PAB-9 rounds names and their ballistics.",
+      "unit_key": "pakchunk9999999999-mods_.357_tactical_val3t_3000_p"
     },
     {
       "mod_id": 5435,
@@ -89,6 +60,34 @@
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5435/5435-1738119061-2147157409.jpeg",
       "summary": "For experienced players who want more challenge. Harder suspect behavior, players die faster, forces to play more tAcTiCaL, has 6 difficulties",
       "unit_key": "pakchunkz9999-veteranai"
+    },
+    {
+      "mod_id": 476,
+      "nexus_name": "Simple Mod Menu / Player Limit Editor",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
+      "summary": "",
+      "unit_key": "playerlimiteditor"
+    },
+    {
+      "mod_id": 2287,
+      "nexus_name": "Tappy",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/2287",
+      "summary": "",
+      "unit_key": "tappy"
+    },
+    {
+      "mod_id": 5307,
+      "nexus_name": "Vant",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307",
+      "summary": "",
+      "unit_key": "vant"
+    },
+    {
+      "mod_id": 5435,
+      "nexus_name": "Veteran AI",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435",
+      "summary": "",
+      "unit_key": "veteranai"
     }
   ]
 }
