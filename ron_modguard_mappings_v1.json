@@ -40,6 +40,14 @@
       "unit_key": "consoleunlocker"
     },
     {
+      "mod_id": 9776,
+      "nexus_name": "Better Flashlight (v1.6.1 The Fifth Gate)",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9776",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9776/9776-1797410019-1839179631.png",
+      "summary": "Reshapes and custom the player's weapon flashlight into a wider, even circular beam with a crisp outer edge, also improve a little of laser",
+      "unit_key": "flashlightfix"
+    },
+    {
       "mod_id": 6420,
       "nexus_name": "LSS",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6420",
@@ -84,6 +92,14 @@
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5486/5486-1739144415-1212586105.png",
       "summary": "Fix Owner View",
       "unit_key": "pakchunk99-fixownerview_p"
+    },
+    {
+      "mod_id": 8561,
+      "nexus_name": "IR Illuminator for NVG",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/8561",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8561/8561-1788303170-965023538.png",
+      "summary": "Adds an IR illuminator that turns on automatically when you equip night vision",
+      "unit_key": "pakchunk99-mod_irillum"
     },
     {
       "mod_id": 476,
@@ -253,6 +269,14 @@
       "unit_key": "pakchunk999-headlight_p"
     },
     {
+      "mod_id": 9900,
+      "nexus_name": "MAC-10",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9900",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9900/9900-1797761735-987262766.jpg",
+      "summary": "Adds the MAC-10 as a standalone primary SMG. It has its own animations.",
+      "unit_key": "pakchunk999-jw_mac10_v0_10_p"
+    },
+    {
       "mod_id": 6420,
       "nexus_name": "undo LSS moving animation",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6420",
@@ -323,6 +347,14 @@
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/2171/2171-1766791113-1141840142.jpg",
       "summary": "Turns the death animations into active ragdolls and adds a completely new and more realistic ragdoll, along with improved blending for many of the other animations.",
       "unit_key": "pakchunk99999-mods_alive_ragdoll_3.0.4_hotfix_p"
+    },
+    {
+      "mod_id": 8642,
+      "nexus_name": "Ready or Custom - Mission Editor Expansion (The Fifth Gate) (TKM)",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/8642",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8642/8642-1788792955-839790730.png",
+      "summary": "Your mission. Your rules. Turn familiar maps into tense searches, chaotic rescues, or carefully balanced tactical challenges. Fine-tune suspect behavior, SWAT tactics, equipment, civilians, traps, doors, and timed objectives directly in the Mission Editor. Save different setups, revisit them whenever you want, and create encounters worth replaying.",
+      "unit_key": "pakchunk99999-zzzzzz_readyorcustom3.7_ru_p"
     },
     {
       "mod_id": 9184,
@@ -402,6 +434,14 @@
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9289/9289-1796518662-1009518915.png",
       "summary": "A full recoil, handling and severe injury overhaul, not easier, just realistic. You'll have to control heavy recoil, push through severe trauma mid fight and pray to survive.",
       "unit_key": "recoilornot"
+    },
+    {
+      "mod_id": 8701,
+      "nexus_name": "ECOTI Adaptive Night Vision and Thermal Overlay",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/8701",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8701/8701-1795025507-938780411.jpg",
+      "summary": "Add thermal vision to your night-vision goggles with four fusion overlays and eight full-view palettes. Install one Vortex PAK variant and the shared ECOTI NightVisionFusion Scripts.",
+      "unit_key": "spearv4optionaleffects"
     },
     {
       "mod_id": 2287,
