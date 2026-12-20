@@ -173,6 +173,14 @@
       "unit_key": "pakchunk99-mods_fasterscorev2_p"
     },
     {
+      "mod_id": 4502,
+      "nexus_name": "FSB Alpha Group (v2) - (EOL)",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/4502",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/4502/4502-1723562874-551773944.jpeg",
+      "summary": "(END OF LIFE) - Mod adds customization FSB Alpha Group gear for LSPD SWAT.",
+      "unit_key": "pakchunk99-mods_fsbalphav2_allinone_p"
+    },
+    {
       "mod_id": 9677,
       "nexus_name": "Rock Island Armory VR80",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9677",
@@ -187,6 +195,30 @@
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8548/8548-1788129359-1395638646.png",
       "summary": "A faithful recreation / remake of the barricaded suspects version of the hotel map from the 2021/2022 early access builds.",
       "unit_key": "pakchunk99-mods_hotelbarricaded_p"
+    },
+    {
+      "mod_id": 811,
+      "nexus_name": "Legacy Alpha FBI HRT",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/811",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/811/811-1703950172-755319412.jpeg",
+      "summary": "Mod adds Alpha FBI HRT uniform from FBI HRT Supporter Edition trailer.",
+      "unit_key": "pakchunk99-mods_legacyalphahrt_allinone_p"
+    },
+    {
+      "mod_id": 804,
+      "nexus_name": "Legacy Alpha SWAT",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/804",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/804/804-1708700507-1950689668.jpeg",
+      "summary": "Mod adds legacy alpha SWAT models from gameplay trailer.",
+      "unit_key": "pakchunk99-mods_legacyalphaswat_allinone_p"
+    },
+    {
+      "mod_id": 3745,
+      "nexus_name": "Legacy Masked SWAT Heads",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/3745",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/3745/3745-1708188283-1925151823.jpeg",
+      "summary": "Mod adds masks from alpha builds for SWAT heads.",
+      "unit_key": "pakchunk99-mods_legacymaskedswatheads_allinone_p"
     },
     {
       "mod_id": 5958,
@@ -283,6 +315,14 @@
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8701/8701-1795025507-938780411.jpg",
       "summary": "Add thermal vision to your night-vision goggles with four fusion overlays and eight full-view palettes. Install one Vortex PAK variant and the shared ECOTI NightVisionFusion Scripts.",
       "unit_key": "pakchunk99998-mods_ecoti_nightvisionfusion_p"
+    },
+    {
+      "mod_id": 2171,
+      "nexus_name": "Ragdolls Return",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/2171",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/2171/2171-1766791113-1141840142.jpg",
+      "summary": "Turns the death animations into active ragdolls and adds a completely new and more realistic ragdoll, along with improved blending for many of the other animations.",
+      "unit_key": "pakchunk99999-mods_alive_ragdoll_3.0.4_hotfix_p"
     },
     {
       "mod_id": 9184,
