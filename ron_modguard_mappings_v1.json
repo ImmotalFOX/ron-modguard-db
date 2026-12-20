@@ -46,12 +46,69 @@
       "unit_key": "mechanix"
     },
     {
+      "mod_id": 9532,
+      "nexus_name": "More Equipment Slots (15-200) v1.6.1",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9532",
+      "summary": "Increases total loadout slots from 15 up to 200. Updated for RoN v1.6 \"The Fifth Gate\".",
+      "unit_key": "pakchunk99-25_slots_p"
+    },
+    {
+      "mod_id": 476,
+      "nexus_name": "Simple Mod Menu / Player Limit Editor",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
+      "summary": "",
+      "unit_key": "pakchunk99-mod_playerlimiteditor"
+    },
+    {
+      "mod_id": 2458,
+      "nexus_name": "Private Airport",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/2458",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/2458/2458-1775616654-1914212777.jpg",
+      "summary": "Remaster of Private Airport AKA Operation Falcon Hour from Rainbow Six 3: Raven Shield",
+      "unit_key": "pakchunk99-mod_privateairport"
+    },
+    {
+      "mod_id": 9109,
+      "nexus_name": "Bearing",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/9109",
+      "summary": "",
+      "unit_key": "pakchunk99-mods_bearing_p"
+    },
+    {
       "mod_id": 8548,
-      "nexus_name": "WENDERLY HILLS HOTEL (TOP FLOOR)",
+      "nexus_name": "Nexus Mod #8548",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8548",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8548/8548-1788129359-1395638646.png",
       "summary": "A faithful recreation / remake of the barricaded suspects version of the hotel map from the 2021/2022 early access builds.",
       "unit_key": "pakchunk99-mods_hotelbarricaded_p"
+    },
+    {
+      "mod_id": 5307,
+      "nexus_name": "Vant",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307",
+      "summary": "",
+      "unit_key": "pakchunk99-mods_vant_vm_p"
+    },
+    {
+      "mod_id": 3869,
+      "nexus_name": "Mechanix",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
+      "summary": "",
+      "unit_key": "pakchunk999-mods_mechanix_mpact_gloves_standalone_p"
+    },
+    {
+      "mod_id": 3869,
+      "nexus_name": "Mechanix",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
+      "summary": "",
+      "unit_key": "pakchunk999-mods_mechanix_og_gloves_standalone_p"
+    },
+    {
+      "mod_id": 5995,
+      "nexus_name": "Bender",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/5995",
+      "summary": "",
+      "unit_key": "pakchunk9999-mods_benderfontreplace_p"
     },
     {
       "mod_id": 9348,
@@ -63,7 +120,7 @@
     },
     {
       "mod_id": 5435,
-      "nexus_name": "AI for Veterans",
+      "nexus_name": "Veteran AI",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5435/5435-1738119061-2147157409.jpeg",
       "summary": "For experienced players who want more challenge. Harder suspect behavior, players die faster, forces to play more tAcTiCaL, has 6 difficulties",
