@@ -49,14 +49,16 @@
       "mod_id": 9532,
       "nexus_name": "More Equipment Slots (15-200) v1.6.1",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9532",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9532/9532-1796411187-196708515.jpg",
       "summary": "Increases total loadout slots from 15 up to 200. Updated for RoN v1.6 \"The Fifth Gate\".",
       "unit_key": "pakchunk99-25_slots_p"
     },
     {
       "mod_id": 476,
-      "nexus_name": "Simple Mod Menu / Player Limit Editor",
+      "nexus_name": "Simple Mod Menu and Blueprint Loader (In Game Menu)",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
-      "summary": "",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/476/476-1774268142-1198722967.jpg",
+      "summary": "Mod settings UI. Edit Player Limit. Load Blueprints & Levels.",
       "unit_key": "pakchunk99-mod_playerlimiteditor"
     },
     {
@@ -68,15 +70,40 @@
       "unit_key": "pakchunk99-mod_privateairport"
     },
     {
+      "mod_id": 476,
+      "nexus_name": "Simple Mod Menu and Blueprint Loader (In Game Menu)",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/476/476-1774268142-1198722967.jpg",
+      "summary": "Mod settings UI. Edit Player Limit. Load Blueprints & Levels.",
+      "unit_key": "pakchunk99-mod_simpleblueprintloader"
+    },
+    {
+      "mod_id": 476,
+      "nexus_name": "Simple Mod Menu and Blueprint Loader (In Game Menu)",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/476/476-1774268142-1198722967.jpg",
+      "summary": "Mod settings UI. Edit Player Limit. Load Blueprints & Levels.",
+      "unit_key": "pakchunk99-mod_simplemodmenu"
+    },
+    {
       "mod_id": 9109,
-      "nexus_name": "Bearing",
+      "nexus_name": "Bearing - Callout Compass",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9109",
-      "summary": "",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9109/9109-1793407601-1902306572.png",
+      "summary": "Adds a native Compass Style setting: Classic, Bearing (NE), Bearing Degrees (NE 045), or Strip, a heading tape at the top of the screen. Pak only, replaces no game files.",
       "unit_key": "pakchunk99-mods_bearing_p"
     },
     {
+      "mod_id": 716,
+      "nexus_name": "Console Unlocker - Camera Mod",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/716",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/716/716-1644599539-658399840.png",
+      "summary": "This mods enables using console commands and has a built in camera mode with adjustable post processing. Press F2 to open.",
+      "unit_key": "pakchunk99-mods_camera_mod"
+    },
+    {
       "mod_id": 8548,
-      "nexus_name": "Nexus Mod #8548",
+      "nexus_name": "WENDERLY HILLS HOTEL (TOP FLOOR)",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8548",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8548/8548-1788129359-1395638646.png",
       "summary": "A faithful recreation / remake of the barricaded suspects version of the hotel map from the 2021/2022 early access builds.",
@@ -84,30 +111,34 @@
     },
     {
       "mod_id": 5307,
-      "nexus_name": "Vant",
+      "nexus_name": "VANT-VM",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307",
-      "summary": "",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5307/5307-1736461784-1548121291.png",
+      "summary": "VANT-VM that replaces the original shield",
       "unit_key": "pakchunk99-mods_vant_vm_p"
     },
     {
       "mod_id": 3869,
-      "nexus_name": "Mechanix",
+      "nexus_name": "Mechanix M-Pact Gloves",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
-      "summary": "",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/3869/3869-1713840768-1708485210.png",
+      "summary": "Adds the Mechanix M-Pact gloves to the game",
       "unit_key": "pakchunk999-mods_mechanix_mpact_gloves_standalone_p"
     },
     {
       "mod_id": 3869,
-      "nexus_name": "Mechanix",
+      "nexus_name": "Mechanix M-Pact Gloves",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
-      "summary": "",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/3869/3869-1713840768-1708485210.png",
+      "summary": "Adds the Mechanix M-Pact gloves to the game",
       "unit_key": "pakchunk999-mods_mechanix_og_gloves_standalone_p"
     },
     {
       "mod_id": 5995,
-      "nexus_name": "Bender",
+      "nexus_name": "Bender Font Replacement (RonSole)",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5995",
-      "summary": "",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5995/5995-1749380681-72093209.png",
+      "summary": "All fonts replaced with Bender. Supports Latin and Cyrillic",
       "unit_key": "pakchunk9999-mods_benderfontreplace_p"
     },
     {
@@ -120,7 +151,7 @@
     },
     {
       "mod_id": 5435,
-      "nexus_name": "Veteran AI",
+      "nexus_name": "AI for Veterans",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5435/5435-1738119061-2147157409.jpeg",
       "summary": "For experienced players who want more challenge. Harder suspect behavior, players die faster, forces to play more tAcTiCaL, has 6 difficulties",
