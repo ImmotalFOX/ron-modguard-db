@@ -8,21 +8,22 @@
       "nexus_name": "More Equipment Slots (15-200) v1.6.1",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9532",
       "summary": "Increases total loadout slots from 15 up to 200. Updated for RoN v1.6 \"The Fifth Gate\".",
-      "unit_key": "25_slots"
+      "unit_key": "25_slots",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9109,
       "nexus_name": "Bearing",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9109",
-      "summary": "",
-      "unit_key": "bearing"
+      "unit_key": "bearing",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5995,
       "nexus_name": "Bender",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5995",
-      "summary": "",
-      "unit_key": "bender"
+      "unit_key": "bender",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5377,
@@ -30,14 +31,15 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5377",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5377/5377-1796656887-2135976453.png",
       "summary": "Overhauls the paperdoll with a dynamic health outline and color-coded limb injuries. Fixes one hit behind outline health status and helmet visibility bug.",
-      "unit_key": "betterpaperdoll"
+      "unit_key": "betterpaperdoll",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 716,
       "nexus_name": "Console Unlocker",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/716",
-      "summary": "",
-      "unit_key": "consoleunlocker"
+      "unit_key": "consoleunlocker",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9776,
@@ -45,14 +47,15 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9776",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9776/9776-1797410019-1839179631.png",
       "summary": "Reshapes and custom the player's weapon flashlight into a wider, even circular beam with a crisp outer edge, also improve a little of laser",
-      "unit_key": "flashlightfix"
+      "unit_key": "flashlightfix",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 6420,
       "nexus_name": "LSS",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6420",
-      "summary": "",
-      "unit_key": "lss"
+      "unit_key": "lss",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9580,
@@ -60,14 +63,15 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9580",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9580/9580-1796554401-1643694228.png",
       "summary": "UE4SS mod that allows to generate maps of different size, visual styles and structure with multiple spawn points support. Includes lots of generation settings.",
-      "unit_key": "mapgenerator"
+      "unit_key": "mapgenerator",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 3869,
       "nexus_name": "Mechanix",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
-      "summary": "",
-      "unit_key": "mechanix"
+      "unit_key": "mechanix",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9289,
@@ -75,7 +79,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9289",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9289/9289-1796518662-1009518915.png",
       "summary": "A full recoil, handling and severe injury overhaul, not easier, just realistic. You'll have to control heavy recoil, push through severe trauma mid fight and pray to survive.",
-      "unit_key": "pakchunk98-recoilornottextures_p"
+      "unit_key": "pakchunk98-recoilornottextures_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9532,
@@ -83,7 +88,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9532",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9532/9532-1796411187-196708515.jpg",
       "summary": "Increases total loadout slots from 15 up to 200. Updated for RoN v1.6 \"The Fifth Gate\".",
-      "unit_key": "pakchunk99-25_slots_p"
+      "unit_key": "pakchunk99-25_slots_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5486,
@@ -91,7 +97,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5486",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5486/5486-1739144415-1212586105.png",
       "summary": "Fix Owner View",
-      "unit_key": "pakchunk99-fixownerview_p"
+      "unit_key": "pakchunk99-fixownerview_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8561,
@@ -99,7 +106,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8561",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8561/8561-1788303170-965023538.png",
       "summary": "Adds an IR illuminator that turns on automatically when you equip night vision",
-      "unit_key": "pakchunk99-mod_irillum"
+      "unit_key": "pakchunk99-mod_irillum",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 476,
@@ -107,7 +115,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/476/476-1774268142-1198722967.jpg",
       "summary": "Mod settings UI. Edit Player Limit. Load Blueprints & Levels.",
-      "unit_key": "pakchunk99-mod_playerlimiteditor"
+      "unit_key": "pakchunk99-mod_playerlimiteditor",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 2458,
@@ -115,7 +124,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/2458",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/2458/2458-1775616654-1914212777.jpg",
       "summary": "Remaster of Private Airport AKA Operation Falcon Hour from Rainbow Six 3: Raven Shield",
-      "unit_key": "pakchunk99-mod_privateairport"
+      "unit_key": "pakchunk99-mod_privateairport",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 476,
@@ -123,7 +133,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/476/476-1774268142-1198722967.jpg",
       "summary": "Mod settings UI. Edit Player Limit. Load Blueprints & Levels.",
-      "unit_key": "pakchunk99-mod_simpleblueprintloader"
+      "unit_key": "pakchunk99-mod_simpleblueprintloader",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 476,
@@ -131,7 +142,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/476/476-1774268142-1198722967.jpg",
       "summary": "Mod settings UI. Edit Player Limit. Load Blueprints & Levels.",
-      "unit_key": "pakchunk99-mod_simplemodmenu"
+      "unit_key": "pakchunk99-mod_simplemodmenu",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9460,
@@ -139,7 +151,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9460",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9460/9460-1795942171-1443906179.png",
       "summary": "UPDATED TO \"THE FIFTH GATE\" This mod adds a new standalone class head helmet ALTYN, the real-world ALTYN titanium helmet, featuring authentic ballistic protection and a functional visor.",
-      "unit_key": "pakchunk99-mods_altyn_helmet_mod_p"
+      "unit_key": "pakchunk99-mods_altyn_helmet_mod_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9109,
@@ -147,7 +160,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9109",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9109/9109-1793407601-1902306572.png",
       "summary": "Adds a native Compass Style setting: Classic, Bearing (NE), Bearing Degrees (NE 045), or Strip, a heading tape at the top of the screen. Pak only, replaces no game files.",
-      "unit_key": "pakchunk99-mods_bearing_p"
+      "unit_key": "pakchunk99-mods_bearing_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 716,
@@ -155,7 +169,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/716",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/716/716-1644599539-658399840.png",
       "summary": "This mods enables using console commands and has a built in camera mode with adjustable post processing. Press F2 to open.",
-      "unit_key": "pakchunk99-mods_camera_mod"
+      "unit_key": "pakchunk99-mods_camera_mod",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5933,
@@ -163,14 +178,15 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5933",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5933/5933-1796392026-1836362980.png",
       "summary": "AKA EAA. Add attachments to weapon mods",
-      "unit_key": "pakchunk99-mods_exsaitx_armory_v2_assets_p"
+      "unit_key": "pakchunk99-mods_exsaitx_armory_v2_assets_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5933,
       "nexus_name": "ExsaitX's Attachment armory (TFG)",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5933",
-      "summary": "",
-      "unit_key": "pakchunk99-mods_exsaitx_armory_v2_blueprints_p"
+      "unit_key": "pakchunk99-mods_exsaitx_armory_v2_blueprints_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5160,
@@ -178,7 +194,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5160",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5160/5160-1734697550-1017629748.png",
       "summary": "A faithful recreation / remake of both night and day variants of the old farm map from the 2021 early access build.",
-      "unit_key": "pakchunk99-mods_farm_p"
+      "unit_key": "pakchunk99-mods_farm_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 7615,
@@ -186,7 +203,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/7615",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/7615/7615-1775886632-1857613250.jpg",
       "summary": "Speeds up score screen",
-      "unit_key": "pakchunk99-mods_fasterscorev2_p"
+      "unit_key": "pakchunk99-mods_fasterscorev2_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 4502,
@@ -194,7 +212,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/4502",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/4502/4502-1723562874-551773944.jpeg",
       "summary": "(END OF LIFE) - Mod adds customization FSB Alpha Group gear for LSPD SWAT.",
-      "unit_key": "pakchunk99-mods_fsbalphav2_allinone_p"
+      "unit_key": "pakchunk99-mods_fsbalphav2_allinone_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9677,
@@ -202,7 +221,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9677",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9677/9677-1797100029-41649351.jpg",
       "summary": "Adds the Rock Island Armory VR80, a 12-gauge AR-style magazine-fed semi-automatic shotgun, to Ready or Not.",
-      "unit_key": "pakchunk99-mods_hjmim1336_vr80_p"
+      "unit_key": "pakchunk99-mods_hjmim1336_vr80_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8548,
@@ -210,7 +230,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8548",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8548/8548-1788129359-1395638646.png",
       "summary": "A faithful recreation / remake of the barricaded suspects version of the hotel map from the 2021/2022 early access builds.",
-      "unit_key": "pakchunk99-mods_hotelbarricaded_p"
+      "unit_key": "pakchunk99-mods_hotelbarricaded_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 811,
@@ -218,7 +239,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/811",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/811/811-1703950172-755319412.jpeg",
       "summary": "Mod adds Alpha FBI HRT uniform from FBI HRT Supporter Edition trailer.",
-      "unit_key": "pakchunk99-mods_legacyalphahrt_allinone_p"
+      "unit_key": "pakchunk99-mods_legacyalphahrt_allinone_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 804,
@@ -226,7 +248,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/804",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/804/804-1708700507-1950689668.jpeg",
       "summary": "Mod adds legacy alpha SWAT models from gameplay trailer.",
-      "unit_key": "pakchunk99-mods_legacyalphaswat_allinone_p"
+      "unit_key": "pakchunk99-mods_legacyalphaswat_allinone_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 3745,
@@ -234,7 +257,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/3745",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/3745/3745-1708188283-1925151823.jpeg",
       "summary": "Mod adds masks from alpha builds for SWAT heads.",
-      "unit_key": "pakchunk99-mods_legacymaskedswatheads_allinone_p"
+      "unit_key": "pakchunk99-mods_legacymaskedswatheads_allinone_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5958,
@@ -242,7 +266,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5958",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5958/5958-1748188498-579216783.png",
       "summary": "A faithful recreation / remake of the Port Hokan map from the 2021/2022 early access builds.",
-      "unit_key": "pakchunk99-mods_port_p"
+      "unit_key": "pakchunk99-mods_port_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5307,
@@ -250,7 +275,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5307/5307-1736461784-1548121291.png",
       "summary": "VANT-VM that replaces the original shield",
-      "unit_key": "pakchunk99-mods_vant_vm_p"
+      "unit_key": "pakchunk99-mods_vant_vm_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9289,
@@ -258,7 +284,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9289",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9289/9289-1796518662-1009518915.png",
       "summary": "A full recoil, handling and severe injury overhaul, not easier, just realistic. You'll have to control heavy recoil, push through severe trauma mid fight and pray to survive.",
-      "unit_key": "pakchunk99-recoilornotvisions_p"
+      "unit_key": "pakchunk99-recoilornotvisions_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 6201,
@@ -266,7 +293,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6201",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/6201/6201-1753015689-1858983016.jpg",
       "summary": "A custom light source placed on your helmet/body/weapon",
-      "unit_key": "pakchunk999-headlight_p"
+      "unit_key": "pakchunk999-headlight_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9900,
@@ -274,7 +302,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9900",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9900/9900-1797761735-987262766.jpg",
       "summary": "Adds the MAC-10 as a standalone primary SMG. It has its own animations.",
-      "unit_key": "pakchunk999-jw_mac10_v0_10_p"
+      "unit_key": "pakchunk999-jw_mac10_v0_10_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 6420,
@@ -282,7 +311,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6420",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/6420/6420-1754826764-85244318.png",
       "summary": "undo LSS weird new moving animations.",
-      "unit_key": "pakchunk999-mods_allu_animfix_dlc4_p"
+      "unit_key": "pakchunk999-mods_allu_animfix_dlc4_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 6941,
@@ -290,15 +320,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/6941",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/6941/6941-1763384409-92294503.png",
       "summary": "Weapon Addon, 102 custom attachments, Black & FDE color",
-      "unit_key": "pakchunk999-mods_exsaitx_radian_model1_p"
-    },
-    {
-      "mod_id": 4516,
-      "nexus_name": "Mechanix The Original Gloves",
-      "nexus_url": "https://www.nexusmods.com/readyornot/mods/4516",
-      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/4516/4516-1723641502-1870911204.png",
-      "summary": "Mod adds the Mechanix \"The Original\" Gloves to the game.",
-      "unit_key": "pakchunk999-mods_mechanix_mpact_gloves_standalone_p"
+      "unit_key": "pakchunk999-mods_exsaitx_radian_model1_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 3869,
@@ -306,7 +329,17 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/3869",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/3869/3869-1713840768-1708485210.png",
       "summary": "Adds the Mechanix M-Pact gloves to the game",
-      "unit_key": "pakchunk999-mods_mechanix_og_gloves_standalone_p"
+      "unit_key": "pakchunk999-mods_mechanix_mpact_gloves_standalone_p",
+      "added_by": "ImmotalFOX"
+    },
+    {
+      "mod_id": 4516,
+      "nexus_name": "Mechanix The Original Gloves",
+      "nexus_url": "https://www.nexusmods.com/readyornot/mods/4516",
+      "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/4516/4516-1723641502-1870911204.png",
+      "summary": "Mod adds the Mechanix \"The Original\" Gloves to the game.",
+      "unit_key": "pakchunk999-mods_mechanix_og_gloves_standalone_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9161,
@@ -314,7 +347,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9161",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9161/9161-1793820026-1924080541.jpg",
       "summary": "大厅开火蓝图实现，理论上它不会因游戏更新而失效 |Blueprint-based lobby firing support. In theory, it should remain compatible with future game updates.",
-      "unit_key": "pakchunk999-mods_yzfirelobby15_p"
+      "unit_key": "pakchunk999-mods_yzfirelobby15_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5995,
@@ -322,7 +356,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5995",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5995/5995-1749380681-72093209.png",
       "summary": "All fonts replaced with Bender. Supports Latin and Cyrillic",
-      "unit_key": "pakchunk9999-mods_benderfontreplace_p"
+      "unit_key": "pakchunk9999-mods_benderfontreplace_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8750,
@@ -330,7 +365,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8750",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8750/8750-1792303377-1432184570.jpg",
       "summary": "M32A1 Launcher Pack Enhanced Enhanced M32A1 Launcher Pack. Includes the two default launchers —Flash and Gas— plus an additional Stinger variant and HE launcher",
-      "unit_key": "pakchunk9999-mods_sm32a1_p"
+      "unit_key": "pakchunk9999-mods_sm32a1_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8701,
@@ -338,7 +374,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8701",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8701/8701-1795025507-938780411.jpg",
       "summary": "Add thermal vision to your night-vision goggles with four fusion overlays and eight full-view palettes. Install one Vortex PAK variant and the shared ECOTI NightVisionFusion Scripts.",
-      "unit_key": "pakchunk99998-mods_ecoti_nightvisionfusion_p"
+      "unit_key": "pakchunk99998-mods_ecoti_nightvisionfusion_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 2171,
@@ -346,7 +383,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/2171",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/2171/2171-1766791113-1141840142.jpg",
       "summary": "Turns the death animations into active ragdolls and adds a completely new and more realistic ragdoll, along with improved blending for many of the other animations.",
-      "unit_key": "pakchunk99999-mods_alive_ragdoll_3.0.4_hotfix_p"
+      "unit_key": "pakchunk99999-mods_alive_ragdoll_3.0.4_hotfix_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8642,
@@ -354,7 +392,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8642",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8642/8642-1788792955-839790730.png",
       "summary": "Your mission. Your rules. Turn familiar maps into tense searches, chaotic rescues, or carefully balanced tactical challenges. Fine-tune suspect behavior, SWAT tactics, equipment, civilians, traps, doors, and timed objectives directly in the Mission Editor. Save different setups, revisit them whenever you want, and create encounters worth replaying.",
-      "unit_key": "pakchunk99999-zzzzzz_readyorcustom3.7_ru_p"
+      "unit_key": "pakchunk99999-zzzzzz_readyorcustom3.7_ru_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9184,
@@ -362,7 +401,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9184",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9184/9184-1793979167-1191592979.jpg",
       "summary": "Shared optics, magazines, grips, lights and muzzle devices for Supervog's weapons. Now with thermal optics: SIG Echo3, AGM Adder and Trijicon UTC xii.",
-      "unit_key": "pakchunk999999-mods_cv_sharedattachments_v4_attachments_1_p"
+      "unit_key": "pakchunk999999-mods_cv_sharedattachments_v4_attachments_1_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8899,
@@ -370,7 +410,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8899",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8899/8899-1793987064-820614681.jpg",
       "summary": "Adds the SIG MCX-SPEAR LT 11.5-inch 5.56 rifle in Black, Coyote and Ghost, with its own first-person animations, black or FDE PMAGs and real-world attachments: optics, canted sights, suppressors, grips, lights, lasers, magazines and ammo. Requires Supervog's Attachments, a separate page.",
-      "unit_key": "pakchunk999999-mods_cv_spear115_v4_core_p"
+      "unit_key": "pakchunk999999-mods_cv_spear115_v4_core_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9676,
@@ -378,7 +419,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9676",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9676/9676-1796970059-453998640.jpg",
       "summary": "Adds the Steyr DMR 762 7.62x51mm marksman rifle in Black and FDE, with its kit (ZCO ZC210 scope with an optional ACRO on top, DUAL762 suppressor, MOE RVG grip, LLM VarioRay, windowed magazine) and the shared optics and devices. Requires Supervog's Attachments.",
-      "unit_key": "pakchunk999999-mods_cv_steyrdmr762_v1_core_p"
+      "unit_key": "pakchunk999999-mods_cv_steyrdmr762_v1_core_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8407,
@@ -386,7 +428,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8407",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8407/8407-1797525562-1485410151.png",
       "summary": "Adds the SAG AK105 Tactical to the game with custom attachments, +M320 UGL MODULE, Tracer bullets and much more. UPDATED TO \"THE FIFTH GATE\" +Flagship V2 mod upgrade!",
-      "unit_key": "pakchunk999999-mods_sag_ak105_tactical_tactical_hands_v1_6_99_p"
+      "unit_key": "pakchunk999999-mods_sag_ak105_tactical_tactical_hands_v1_6_99_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9348,
@@ -394,7 +437,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9348",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9348/9348-1795190084-1633084153.jpg",
       "summary": "UPDATED TO \"THE FIFTH GATE\" This mod adds a new weapon, the AS VAL TACTICAL, featuring dynamic barrel heating, weapon inspection animation, actual SP-5/SP-6/PAB-9 rounds names and their ballistics.",
-      "unit_key": "pakchunk99999999-mods_as_val_tactical_9x39_2000_p"
+      "unit_key": "pakchunk99999999-mods_as_val_tactical_9x39_2000_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9708,
@@ -402,7 +446,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9708",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9708/9708-1797096158-1880629397.png",
       "summary": "This mod adds a new weapon .357-caliber revolver (M&P R8) in a tactical configuration. The cylinder holds 8 rounds. You can inspect the weapon by holding the P key.",
-      "unit_key": "pakchunk9999999999-mods_.357_tactical_val3t_3000_p"
+      "unit_key": "pakchunk9999999999-mods_.357_tactical_val3t_3000_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8641,
@@ -410,7 +455,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8641",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8641/8641-1788943613-2105070806.png",
       "summary": "UPDATED TO \"THE FIFTH GATE\" This mod adds a new pistol — MP-443 Grach (6P35) Based on a realistic prototype.",
-      "unit_key": "pakchunk9999999999-mods_mp443_grach_val3t_1000_p"
+      "unit_key": "pakchunk9999999999-mods_mp443_grach_val3t_1000_p",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5435,
@@ -418,14 +464,15 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/5435/5435-1738119061-2147157409.jpeg",
       "summary": "For experienced players who want more challenge. Harder suspect behavior, players die faster, forces to play more tAcTiCaL, has 6 difficulties",
-      "unit_key": "pakchunkz9999-veteranai"
+      "unit_key": "pakchunkz9999-veteranai",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 476,
       "nexus_name": "Simple Mod Menu / Player Limit Editor",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/476",
-      "summary": "",
-      "unit_key": "playerlimiteditor"
+      "unit_key": "playerlimiteditor",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 9289,
@@ -433,7 +480,8 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/9289",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/9289/9289-1796518662-1009518915.png",
       "summary": "A full recoil, handling and severe injury overhaul, not easier, just realistic. You'll have to control heavy recoil, push through severe trauma mid fight and pray to survive.",
-      "unit_key": "recoilornot"
+      "unit_key": "recoilornot",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 8701,
@@ -441,28 +489,29 @@
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/8701",
       "picture_url": "https://staticdelivery.nexusmods.com/mods/4205/images/8701/8701-1795025507-938780411.jpg",
       "summary": "Add thermal vision to your night-vision goggles with four fusion overlays and eight full-view palettes. Install one Vortex PAK variant and the shared ECOTI NightVisionFusion Scripts.",
-      "unit_key": "spearv4optionaleffects"
+      "unit_key": "spearv4optionaleffects",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 2287,
       "nexus_name": "Tappy",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/2287",
-      "summary": "",
-      "unit_key": "tappy"
+      "unit_key": "tappy",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5307,
       "nexus_name": "Vant",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5307",
-      "summary": "",
-      "unit_key": "vant"
+      "unit_key": "vant",
+      "added_by": "ImmotalFOX"
     },
     {
       "mod_id": 5435,
       "nexus_name": "Veteran AI",
       "nexus_url": "https://www.nexusmods.com/readyornot/mods/5435",
-      "summary": "",
-      "unit_key": "veteranai"
+      "unit_key": "veteranai",
+      "added_by": "ImmotalFOX"
     }
   ]
 }
